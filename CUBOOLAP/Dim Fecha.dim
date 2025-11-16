@@ -1,0 +1,316 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="00dd7ea4-1420-4533-83d7-7e3495ba687c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Fecha</ID>
+  <Name>Dim Fecha</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2338" scrolltop="-2090" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="90" x="7197" y="6165" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimFecha" left="-157" top="-677" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3281" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000d10c000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimFecha" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2338</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2090</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-157</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-677</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>90</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="cc54f26a-8879-43c4-9903-9bdd5a4b9b63">
+    <DataSourceViewID>DW Farmacia</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="c76bb436-8fe7-4442-a9b4-2846f504dc97">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="a984f73b-2a60-4940-a6bf-56c5265a128e">
+      <ID>Fecha Key</ID>
+      <Name>Fecha Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6399a9d2-348a-46e1-bbe3-6d6f7c6088ab">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1dae0b94-53fc-4dc1-8829-48e5c8a0d1b7">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>FechaKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="18716562-ee4f-4805-b2ef-f66f3f84d986">
+          <AttributeID>Mes</AttributeID>
+          <Name>Mes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c6724990-7c7d-467f-9453-cc9fb50ec362">
+          <AttributeID>Dia</AttributeID>
+          <Name>Dia</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b693d74f-bb43-4a86-9859-cc56a1fb13cf">
+          <AttributeID>Nombre Dia</AttributeID>
+          <Name>Nombre Dia</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cd1aae6f-14d6-4e7f-89ca-b8512e2a6872">
+          <AttributeID>Nombre Dia Corto</AttributeID>
+          <Name>Nombre Dia Corto</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5beccc07-b5b6-44e3-a93b-b7cfe76bafa8">
+          <AttributeID>Mes Num</AttributeID>
+          <Name>Mes Num</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0d385830-450b-4219-a647-7080d90e0e2b">
+          <AttributeID>Mes Nom</AttributeID>
+          <Name>Mes Nom</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2f22829a-21af-4547-a32c-1b9b3fffbe6c">
+          <AttributeID>Anio Num</AttributeID>
+          <Name>Anio Num</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="fb9d6e53-a925-4587-b2cc-0a3f3018df93">
+          <AttributeID>Anio Nom</AttributeID>
+          <Name>Anio Nom</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0e09b3a2-70dd-41e8-9ac7-325add80ab21">
+          <AttributeID>Semana Nom</AttributeID>
+          <Name>Semana Nom</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="df8db260-527b-4186-9f0c-05dce0ba7221">
+          <AttributeID>Semana Num</AttributeID>
+          <Name>Semana Num</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e740e4c1-20e5-47a9-a143-d7b6d297c7da">
+          <AttributeID>Fecha</AttributeID>
+          <Name>Fecha</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="36d3e742-a867-4c44-a1ee-2aa054e9a66e">
+      <ID>Mes</ID>
+      <Name>Mes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a77a36b4-9627-475c-8886-ded2c845ac4f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1197b47c-b4b2-4cfb-873f-eee4bc20a5f9">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Mes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4ba18b90-4510-48b1-b25d-ea8bc06ab261">
+      <ID>Dia</ID>
+      <Name>Dia</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1c1cd700-6f34-46cc-881d-621a3c030ab0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6d36352c-ea83-4529-9b41-e255490c8ace">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Dia</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d00323dc-b6fd-4f03-ad1b-762664823f73">
+      <ID>Nombre Dia</ID>
+      <Name>Nombre Dia</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="79e5b6ef-86d2-4f34-8e85-db232512758d">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c1c4f06c-f703-4907-9f63-5fa77683168d">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>NombreDia</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="75164244-4a37-44cb-bb19-938ad76d8af5">
+      <ID>Nombre Dia Corto</ID>
+      <Name>Nombre Dia Corto</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fd198718-e77a-4a8a-9556-b6793e9aeb4e">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="49df4d70-0774-43cf-8201-f91697ff0dfc">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>NombreDiaCorto</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3b7c825d-949c-4278-a1a5-937f17e3816e">
+      <ID>Mes Num</ID>
+      <Name>Mes Num</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9084dba4-7819-4541-b01b-3d9743e69a56">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="dbea9e00-c5ea-4d60-bd9a-665706e37dc6">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Mes_Num</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a206baf8-43ef-48a8-ad54-2d3741694e0c">
+      <ID>Mes Nom</ID>
+      <Name>Mes Nom</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e4b0b9df-426e-4d6a-9eb5-709b7ce60562">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b7dcaa6b-8c47-44b9-b2c5-f691e9e9521d">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Mes_Nom</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a8ca50b6-e937-4994-8b77-f1dd9200a501">
+      <ID>Anio Num</ID>
+      <Name>Anio Num</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="cf4ee4be-465d-4bec-a831-4e832f8d1c58">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7ceb6e5d-2ab1-4d1a-8e23-46a70c86d81f">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Anio_Num</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f052efc6-bc34-4b54-b5f6-b3848a2c91fe">
+      <ID>Anio Nom</ID>
+      <Name>Anio Nom</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="81fe6613-dde8-4578-9b8f-43c6c1bdb2e4">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="71649686-eea0-495b-8f02-d4cb37a5dbf5">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Anio_Nom</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="20c0cd8d-9bb6-46fc-8eae-a9fb7a4b9328">
+      <ID>Semana Nom</ID>
+      <Name>Semana Nom</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3b85682b-4ddc-4de5-9e17-55283083c2c6">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f286b8ba-8ec6-4bab-a863-d92ee99bc816">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Semana_Nom</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fb646c3e-46a4-4374-9d2e-16cc52049311">
+      <ID>Semana Num</ID>
+      <Name>Semana Num</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a9183c9f-2f40-4553-bed4-c45b66e8fb2c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ef8008c8-4c0a-42a7-9f10-74785d36240d">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Semana_Num</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="315df68e-0194-4c9d-8fba-ec9bd5a8a3bd">
+      <ID>Fecha</ID>
+      <Name>Fecha</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d38b8548-f8a8-4f72-855d-264f7b40aee5">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2885e90e-80b0-4628-ba78-0f650d8c7af9">
+            <TableID>dbo_DimFecha</TableID>
+            <ColumnID>Fecha</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
